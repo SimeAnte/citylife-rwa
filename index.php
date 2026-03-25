@@ -13,7 +13,7 @@ include("db.php");
 
 <nav>
     <a href="index.php">Početna</a>
-    <a href="#">Gradovi</a>
+    <a href="gradovi.php">Gradovi</a>
     <a href="#">Sadržaji</a>
     <a href="#">Događaji</a>
     <a href="#">Kontakt</a>
